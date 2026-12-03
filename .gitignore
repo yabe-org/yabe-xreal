@@ -6,6 +6,7 @@
 *_DoNotShip/
 /.utmp/
 /.clangd-build/
+/Assets/Plugins/Android/YabeLib.androidlib/src/main/cpp/local.cmake
 
 # from https://github.com/github/gitignore/blob/main/Unity.gitignore
 /[Ll]ibrary/
